@@ -1,0 +1,210 @@
+:root{
+  --primrpcolor:#FFFFFF	;
+  --secondarycolor:#F8F9FA	;
+  --primarycard:#2196F3;
+  --primarytextcolor:#37474F;
+  --color3tanbihat:#FFF9C4;
+  --padding:5%;
+}
+*{
+  margin: 0;
+  padding: 0;
+box-sizing: border-box;
+}
+html{
+    font-family: 'Tajawal', sans-serif;
+
+font-size: 16px;
+}
+.container{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--secondarycolor);
+}
+.nav_bar{
+    width: 250px;
+    background-color: var(--primrpcolor);
+    height: 100vh;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.1) ;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    border-top-left-radius:30px ;
+}
+nav ul li {
+    padding-bottom:2rem ;
+    margin-top:0.50rem ;
+    
+   
+}
+
+nav  a{
+text-decoration: none;
+color: var(--primarytextcolor);
+font-size: 1.2rem;
+
+
+}
+
+nav  li {
+    list-style-type: none;
+}
+nav ul li a i{
+    font-size: 1.3rem;
+}
+.title_site{
+  color: var(--primarytextcolor);
+  font-size: 2rem;
+  font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 2rem;
+    cursor: pointer;
+}
+ .title_site span{
+    color: var(--primarycard);
+}
+/* .navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    background-color: yellow;
+} */
+ .content{
+    width: 100%;
+    height: 100vh;
+   
+    
+ }
+ .content-text{
+    flex-grow: 1;
+    padding: var(--padding);
+
+ }
+.content-text p{
+    font-size: 1.2em;
+    
+}
+#nomuser{
+  color: var(--primarycard);
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  text-align: center;
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+}
+.cards{
+    
+    display: flex;
+    justify-content: space-between;
+}
+.cards .card{
+    width: 30%;
+    height: 200px;
+    background-color: var(--primrpcolor);
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+.cards .card h1{
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    color: var(--primarytextcolor);
+}
+.cards .card:hover{
+    transform: scale(1.05);
+}
+.card a {
+    text-decoration: none;
+    
+    padding: 1rem 1.3rem ;
+    
+   
+}
+.card a i {
+    font-size: 1rem;
+    color: var(--primarycard);
+}
+.card h2{
+    font-size: 1.5rem;
+    
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+}
+.card p{
+    font-size: 1rem;
+    color: var(--primarytextcolor);
+} 
+/* ///////buttoncard//////////////////   */
+/* From Uiverse.io by alexmaracinaru */ 
+.cta {
+  position: relative;
+  margin: auto;
+  padding: 12px 18px;
+  transition: all 0.2s ease;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.cta:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  border-radius: 50px;
+  background: var(--primarycard);
+  width: 45px;
+  height: 45px;
+  transition: all 0.3s ease;
+}
+
+.cta span {
+  position: relative;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color:var(--primarytextcolor);
+}
+
+.cta svg {
+  position: relative;
+  top: 0;
+  margin-left: 10px;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke: #234567;
+  stroke-width: 2;
+  transform: translateX(-5px);
+  transition: all 0.3s ease;
+}
+
+.cta:hover:before {
+  width: 100%;
+  background: var(--primarycard);
+}
+
+.cta:hover svg {
+  transform: translateX(0);
+}
+
+.cta:active {
+  transform: scale(0.95);
+}

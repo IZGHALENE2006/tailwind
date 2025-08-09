@@ -1,0 +1,353 @@
+:root{
+  --primrpcolor:#FFFFFF	;
+  --secondarycolor:#F8F9FA	;
+  --primarycard:#2196F3;
+  --primarytextcolor:#37474F;
+  --color3tanbihat:#FFF9C4;
+  --padding:5%;
+}
+*{
+  margin: 0;
+  padding: 0;
+box-sizing: border-box;
+}
+html{
+    font-family: 'Tajawal', sans-serif;
+
+font-size: 16px;
+}
+.container{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--secondarycolor);
+}
+.containerclick{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--secondarycolor);
+}
+.nav_bar{
+    width: 250px;
+    background-color: var(--primrpcolor);
+    height: 100vh;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.1) ;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    border-top-left-radius:30px ;
+}
+/* .btn{
+    background-color: var(--primarycard);
+    color: var(--primrpcolor);
+    padding: 1rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.3rem;
+    transition: background-color 0.3s ease;
+} */
+
+/* From Uiverse.io by barisdogansutcu */ 
+button {
+  padding: 17px 40px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: 0;
+  background-color: var(--primarycard);
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: 15px;
+  transition: all 0.5s ease;
+  box-shadow: var(--primarytextcolor) 0px 7px 10px 0px;
+  font-size: 1.3rem;
+   
+}
+
+button:hover {
+  letter-spacing: 3px;
+  background-color: hsl(199, 62%, 53%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: #2196F3 0px 7px 29px 0px;
+}
+
+button:active {
+  letter-spacing: 3px;
+  background-color: hsl(188, 86%, 38%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: var(--primarycard);
+  transform: translateY(10px);
+  transition: 100ms;
+}
+
+.title_site{
+  color: var(--primarytextcolor);
+  font-size: 2rem;
+  font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 2rem;
+    cursor: pointer;
+}
+ .title_site span{
+    color: var(--primarycard);
+}
+/* .navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    background-color: yellow;
+} */
+ .content{
+    width: 100%;
+    height: 100vh;
+   
+    
+ }
+ .content-text{
+    flex-grow: 1;
+    padding: var(--padding);
+
+ }
+.content-text p{
+    font-size: 1.2em;
+    
+}
+#nomuser{
+  color: var(--primarycard);
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  text-align: center;
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+}
+
+.cards{
+    
+    display: flex;
+    justify-content: start;
+    flex-wrap: wrap;
+    
+}
+.cards .carde{
+    width: 30%;
+    height: 300px;
+    background-color: var(--primrpcolor);
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 5PX 10px 5px rgba(0,0,0,0.1);
+    border: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+   
+
+}
+
+.carde:hover {
+ 
+ box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+ transform: scale(1.03);
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+    
+    height: 100px;
+  width: 100%;
+    border-radius: 10px;
+   
+}
+.in{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+   border-radius: 1rem;
+}
+.tamarin{
+  background-color: var(--primarytextcolor);
+  margin-left: 0.70rem;
+ box-shadow: 5px 4px 3px var(--primarytextcolor);
+
+}
+.hadf{
+  background-color: var(--primarycard);
+  margin-right: 0.70rem;
+ box-shadow: 5px 4px 3px var(--primarytextcolor);
+
+}
+.actions{
+    display: flex;
+    flex-direction: column;
+    margin-top: 5rem;
+}
+
+
+
+
+
+
+.fromadd{
+  display: none;
+}
+
+
+/* From Uiverse.io by vinodjangid07 */ 
+.form_main {
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(255, 255, 255);
+  padding: 30px 30px 30px 30px;
+  box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.062);
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.form_main::before {
+  position: absolute;
+  content: "";
+  width: 300px;
+  height: 300px;
+  background-color: rgb(209, 193, 255);
+  transform: rotate(45deg);
+  left: -180px;
+  bottom: 30px;
+  z-index: 1;
+  border-radius: 30px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.082);
+}
+
+.heading {
+  font-size: 2em;
+  color: #2e2e2e;
+  font-weight: 700;
+  margin: 5px 0 10px 0;
+  z-index: 2;
+}
+
+.inputContainer {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+
+.inputField {
+  width: 100%;
+  height: 30px;
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid rgb(173, 173, 173);
+  margin: 10px 0;
+  color: black;
+  font-size: .8em;
+  font-weight: 500;
+  box-sizing: border-box;
+  padding-left: 30px;
+}
+
+.inputField:focus {
+  outline: none;
+  border-bottom: 2px solid rgb(199, 114, 255);
+}
+
+.inputField::placeholder {
+  color: rgb(80, 80, 80);
+  font-size: 1em;
+  font-weight: 500;
+}
+
+#button {
+  z-index: 2;
+  position: relative;
+  width: 100%;
+  border: none;
+  background-color: rgb(73, 140, 222);
+  height: 30px;
+  color: white;
+  font-size: .8em;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+#button:hover {
+  background-color: rgb(29, 78, 169);
+}
+
+.forgotLink {
+  z-index: 2;
+  font-size: .7em;
+  font-weight: 500;
+  color: rgb(24, 114, 128);
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+
+
+
+
+
+.color-circle {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  margin: 0 6px;
+  border: 2px solid #ccc;
+  cursor: pointer;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+input[type="radio"]:checked + .color-circle {
+  border: 3px solid #000;
+}
+
+
+
+/* --------------------appendcaed------------ */
+
+
+
+
+/* From Uiverse.io by dylanharriscameron */ 
+/* .carde {
+  position: relative;
+  width: 300PX;
+  height: 250px;
+  border-radius: 14px;
+ 
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 20px 20px 60px #bebebe, -20px -20px 60px #ffffff;
+  ;
+} */
+
+
